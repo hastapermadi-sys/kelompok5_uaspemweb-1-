@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<!-- saved from url=(0037)http://localhost/CampusGear/login.php -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>CampusGear Login</title>
+
+<link href="./index_files/bootstrap.min.css" rel="stylesheet">
+
+<link href="./index_files/bootstrap-icons.css" rel="stylesheet">
+
+<link href="./index_files/css2" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(135deg,#2563eb,#1d4ed8);
+overflow:hidden;
+
+}
+
+body::before{
+
+content:"";
+position:absolute;
+width:450px;
+height:450px;
+background:rgba(255,255,255,.08);
+border-radius:50%;
+top:-150px;
+right:-120px;
+
+}
+
+body::after{
+
+content:"";
+position:absolute;
+width:350px;
+height:350px;
+background:rgba(255,255,255,.08);
+border-radius:50%;
+left:-120px;
+bottom:-120px;
+
+}
+
+.login-card{
+
+position:relative;
+width:430px;
+background:white;
+border-radius:25px;
+overflow:hidden;
+box-shadow:0 25px 60px rgba(0,0,0,.3);
+z-index:10;
+
+}
+
+.top-area{
+
+background:linear-gradient(135deg,#2563eb,#1d4ed8);
+padding:35px;
+text-align:center;
+color:white;
+
+}
+
+.logo{
+
+width:85px;
+height:85px;
+border-radius:50%;
+background:white;
+padding:10px;
+object-fit:contain;
+box-shadow:0 8px 20px rgba(0,0,0,.2);
+
+}
+
+.title{
+
+margin-top:15px;
+font-size:30px;
+font-weight:bold;
+
+}
+
+.subtitle{
+
+font-size:14px;
+opacity:.9;
+
+}
+
+.login-body{
+
+padding:30px;
+
+}
+
+.input-group{
+
+margin-bottom:18px;
+
+}
+
+.input-group-text{
+
+background:#2563eb;
+color:white;
+border:none;
+
+}
+
+.form-control{
+
+height:50px;
+
+}
+
+.form-control:focus{
+
+box-shadow:none;
+border-color:#2563eb;
+
+}
+
+.btn-login{
+
+height:52px;
+font-weight:bold;
+font-size:17px;
+border-radius:10px;
+background:#2563eb;
+border:none;
+transition:.3s;
+
+}
+
+.btn-login:hover{
+
+background:#1d4ed8;
+
+}
+
+.footer{
+
+text-align:center;
+margin-top:20px;
+font-size:13px;
+color:#666;
+
+}
+
+</style>
+
+<link type="text/css" rel="stylesheet" href="chrome-extension://fdhgeoginicibhagdmblfikbgbkahibd/css/mcafee_fonts.css"></head>
+
+<body>
+
+<div class="login-card">
+
+    <div class="top-area">
+
+        <img src="./index_files/logo.png" class="logo" alt="CampusGear">
+
+        <h2 class="title">
+            Kelompok 5
+        </h2>
+
+        <p class="subtitle">
+            Sistem Peminjaman Alat Kampus
+        </p>
+
+<div class="mt-4">
+
+    <div class="card border-0 shadow-sm bg-light">
+
+        <div class="card-body py-2">
+
+            <h6 class="text-primary text-center mb-3">
+
+                <i class="bi bi-people-fill"></i>
+
+                Kelompok 5
+
+            </h6>
+
+            <p class="mb-1 text-dark">
+
+                <strong>Rizky Rahmaulana</strong> - 243510063
+
+            </p>
+
+            <p class="mb-1 text-dark">
+
+                <strong>Lastio Alfiardi</strong> - 243510618
+
+            </p>
+
+            <p class="mb-0 text-dark">
+
+                <strong>Hasta Aguz Permadi</strong> - 243510497
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+    </div>
+
+    <div class="login-body">
+
+        
+        <form method="POST">
+
+            <div class="input-group" style="transform: scale(1); transition: 0.3s;">
+
+                <span class="input-group-text">
+
+                    <i class="bi bi-person-fill"></i>
+
+                </span>
+
+                <input type="text" name="username" class="form-control" placeholder="Masukkan Username" required="">
+
+            </div>
+
+            <div class="input-group" style="transform: scale(1); transition: 0.3s;">
+
+                <span class="input-group-text">
+
+                    <i class="bi bi-lock-fill"></i>
+
+                </span>
+
+                <input type="password" name="password" id="password" class="form-control" placeholder="Masukkan Password" required="">
+
+                <button class="btn btn-outline-secondary" type="button" onclick="lihatPassword()">
+
+                    <i id="iconPassword" class="bi bi-eye-fill"></i>
+
+                </button>
+
+            </div>
+
+            <div class="d-grid mt-4">
+
+                <button type="submit" name="login" class="btn btn-login">
+
+                    <i class="bi bi-box-arrow-in-right"></i>
+
+                    LOGIN
+
+                </button>
+
+            </div>
+
+        </form>
+
+        <div class="footer">
+
+            <hr>
+
+            <strong>CampusGear Inventory System</strong>
+
+            <br>
+
+            Universitas Islam Riau
+
+            <br>
+
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="./index_files/bootstrap.bundle.min.js.download"></script>
+
+<script>
+
+function lihatPassword(){
+
+    let password=document.getElementById("password");
+
+    let icon=document.getElementById("iconPassword");
+
+    if(password.type==="password"){
+
+        password.type="text";
+
+        icon.classList.remove("bi-eye-fill");
+
+        icon.classList.add("bi-eye-slash-fill");
+
+    }else{
+
+        password.type="password";
+
+        icon.classList.remove("bi-eye-slash-fill");
+
+        icon.classList.add("bi-eye-fill");
+
+    }
+
+}
+
+const input=document.querySelectorAll(".form-control");
+
+input.forEach(function(x){
+
+    x.addEventListener("focus",function(){
+
+        this.parentElement.style.transform="scale(1.02)";
+
+        this.parentElement.style.transition=".3s";
+
+    });
+
+    x.addEventListener("blur",function(){
+
+        this.parentElement.style.transform="scale(1)";
+
+    });
+
+});
+
+</script>
+
+
+
+<span id="PING_CONTENT_DLS_POPUP" style="display: none;"></span><div style="background-color: transparent; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; bottom: 15px; display: block; margin: 0px; opacity: 1; padding: 0px; position: fixed; right: 15px; z-index: 2147483647;"><template shadowrootmode="closed"><style>/*!
+ * 
+ *     MCAFEE RESTRICTED CONFIDENTIAL
+ *     Copyright (c) 2026 McAfee, LLC
+ *
+ *     The source code contained or described herein and all documents related
+ *     to the source code ("Material") are owned by McAfee or its
+ *     suppliers or licensors. Title to the Material remains with McAfee
+ *     or its suppliers and licensors. The Material contains trade
+ *     secrets and proprietary and confidential information of McAfee or its
+ *     suppliers and licensors. The Material is protected by worldwide copyright
+ *     and trade secret laws and treaty provisions. No part of the Material may
+ *     be used, copied, reproduced, modified, published, uploaded, posted,
+ *     transmitted, distributed, or disclosed in any way without McAfee's prior
+ *     express written permission.
+ *
+ *     No license under any patent, copyright, trade secret or other intellectual
+ *     property right is granted to or conferred upon you by disclosure or
+ *     delivery of the Materials, either expressly, by implication, inducement,
+ *     estoppel or otherwise. Any license under such intellectual property rights
+ *     must be expressed and approved by McAfee in writing.
+ *
+ */
+@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-Thin.ttf") format("truetype");font-weight:100;font-style:normal}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-ThinItalic.ttf") format("truetype");font-weight:100;font-style:italic}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-ExtraLight.ttf") format("truetype");font-weight:200;font-style:normal}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-ExtraLightItalic.ttf") format("truetype");font-weight:200;font-style:italic}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-Light.ttf") format("truetype");font-weight:300;font-style:normal}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-LightItalic.ttf") format("truetype");font-weight:300;font-style:italic}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-Regular.ttf") format("truetype");font-weight:400;font-style:normal}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-Italic.ttf") format("truetype");font-weight:400;font-style:italic}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-Medium.ttf") format("truetype");font-weight:500;font-style:normal}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-MediumItalic.ttf") format("truetype");font-weight:500;font-style:italic}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-SemiBold.ttf") format("truetype");font-weight:600;font-style:normal}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-SemiBoldItalic.ttf") format("truetype");font-weight:600;font-style:italic}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-Bold.ttf") format("truetype");font-weight:700;font-style:normal}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-BoldItalic.ttf") format("truetype");font-weight:700;font-style:italic}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-ExtraBold.ttf") format("truetype");font-weight:800;font-style:normal}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-ExtraBoldItalic.ttf") format("truetype");font-weight:800;font-style:italic}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-Black.ttf") format("truetype");font-weight:900;font-style:normal}@font-face{font-family:"McAfeePoppins";src:url("../../../fonts/Poppins-BlackItalic.ttf") format("truetype");font-weight:900;font-style:italic}*{border:0;box-sizing:border-box;font:inherit;font-family:"McAfeePoppins",Helvetica,Arial;font-size:100%;margin:0;padding:0;vertical-align:baseline;outline:none}article,aside,details,figcaption,figure,footer,header,hgroup,menu,nav,section{display:block}html,body{background-color:#f5f6fa;font-family:"McAfeePoppins",Helvetica,Arial;line-height:1;height:100%;width:100%}ol,ul{list-style:none}blockquote,q{quotes:none}blockquote:after,blockquote:before,q:after,q:before{content:"";content:none}table{border-collapse:collapse;border-spacing:0}b{font-weight:bold}img{display:block}.dls__container{align-items:center;display:flex;margin:0 auto;margin-top:50px;position:relative}.dls__popup__expanded{align-items:center;overflow:hidden;border-radius:100px;cursor:pointer;display:flex;left:0;padding:15px;position:absolute;height:95px;width:383px;background-color:#fff;transition:all .3s ease-in-out}.dls__popup__expanded .dls__icon{height:65px;width:73px}.content{margin-left:12px}.content .content__images{display:flex;align-items:center;width:250px}.content .content__images .seperator__line{margin-left:5px;margin-right:10px}.content .content__images #dls_close_icon{cursor:pointer;margin-left:auto;margin-right:0px}.content p{font-family:"McAfeePoppins",Helvetica,Arial;font-weight:"400";font-size:14px;line-height:20px;margin-top:8px;color:#4258ff;width:250px;cursor:pointer}.shield{overflow:hidden;box-shadow:0px 2px 4px 0px rgba(33,41,52,.12),0px -1px 2px 0px rgba(0,0,0,.08);align-items:center;border-radius:100px;bottom:0;display:flex;height:95px;justify-content:center;position:absolute;right:0;width:383px;transition:all .3s ease-in-out}.shield__circle{display:flex;justify-content:center;align-items:center;width:55px;height:55px;background-color:#c01818;transition:all .6s ease-in-out .2s;z-index:1;opacity:0}
+
+/*# sourceMappingURL=../sourceMap/edge/css/download_scan_popup.css.map*/</style><div class="dls__container">
+  <div class="shield" style="background: transparent; opacity: 0.1; display: none;">
+    <div class="shield__circle" style="opacity: 1;">
+      <img src="chrome-extension://fdhgeoginicibhagdmblfikbgbkahibd/images/download_scan/mcafee_logo_white.svg?secret=jp2an3" x-mcsrc="" id="dls_ballon_icon" x-mcsrcparsed="true">
+    </div>
+    <div class="dls__popup__expanded" style="opacity: 0;">
+      <img src="chrome-extension://fdhgeoginicibhagdmblfikbgbkahibd/images/download_scan/download_scan_icon.svg?secret=jp2an3" x-mcsrc="" class="dls__icon" x-mcsrcparsed="true">
+      <div class="content">
+        <div class="content__images">
+          <img src="chrome-extension://fdhgeoginicibhagdmblfikbgbkahibd/images/download_scan/mcafee_logo_red.svg?secret=jp2an3" x-mcsrc="" id="dls_mcafee_logo" x-mcsrcparsed="true">
+          <img src="chrome-extension://fdhgeoginicibhagdmblfikbgbkahibd/images/download_scan/seperator_line.svg?secret=jp2an3" x-mcsrc="" class="seperator__line" x-mcsrcparsed="true">
+          <img src="chrome-extension://fdhgeoginicibhagdmblfikbgbkahibd/images/download_scan/webadvisor.svg?secret=jp2an3" x-mcsrc="" x-mcsrcparsed="true">
+          <img src="chrome-extension://fdhgeoginicibhagdmblfikbgbkahibd/images/download_scan/close-outline.svg?secret=jp2an3" x-mcsrc="" id="dls_close_icon" x-mcsrcparsed="true">
+        </div>
+        <p id="download_scan_popup_expanded_descriptions">Your download's being scanned. We'll let you know if there's an issue.</p>
+      </div>
+    </div>
+  </div>
+</div><style>/*!
+ * 
+ *     MCAFEE RESTRICTED CONFIDENTIAL
+ *     Copyright (c) 2026 McAfee, LLC
+ *
+ *     The source code contained or described herein and all documents related
+ *     to the source code ("Material") are owned by McAfee or its
+ *     suppliers or licensors. Title to the Material remains with McAfee
+ *     or its suppliers and licensors. The Material contains trade
+ *     secrets and proprietary and confidential information of McAfee or its
+ *     suppliers and licensors. The Material is protected by worldwide copyright
+ *     and trade secret laws and treaty provisions. No part of the Material may
+ *     be used, copied, reproduced, modified, published, uploaded, posted,
+ *     transmitted, distributed, or disclosed in any way without McAfee's prior
+ *     express written permission.
+ *
+ *     No license under any patent, copyright, trade secret or other intellectual
+ *     property right is granted to or conferred upon you by disclosure or
+ *     delivery of the Materials, either expressly, by implication, inducement,
+ *     estoppel or otherwise. Any license under such intellectual property rights
+ *     must be expressed and approved by McAfee in writing.
+ *
+ */
+.mc-interactive-balloon{position:absolute;right:-50px;bottom:8px;box-shadow:rgba(0,0,0,.12) 0px 0px 10px;height:40px;width:40px;background:#1671ee;border-radius:20px;display:flex;justify-content:center;align-items:center}
+
+/*# sourceMappingURL=../sourceMap/edge/css/interactive_balloon.css.map*/</style></template></div></body></html>
